@@ -1,0 +1,11 @@
+{
+  "name": "Skillora",
+  "description": "Créez des CV professionnels, modernes et personnalisés automatiquement grâce à l'IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "AI-powered CV generation",
+    "Multiple professional templates",
+    "PDF Export",
+    "Real-time preview"
+  ]
+}
